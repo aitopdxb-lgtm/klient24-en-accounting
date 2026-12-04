@@ -54,3 +54,11 @@ No. Complete map listings plus a Telegram intake bot are enough — the bot cove
 
 Canonical: https://klient24.online/en-lidogeneraciya-buhgalterskie-uslugi.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-en-interior-design](https://github.com/aitopdxb-lgtm/klient24-en-interior-design) — гайд из базы Клиент24 (CORE-30)
+- [klient24-goroda-uzbekistan](https://github.com/aitopdxb-lgtm/klient24-goroda-uzbekistan) — гайд из базы Клиент24 (CORE-30)
+- [klient24-kalkulyator-poter](https://github.com/aitopdxb-lgtm/klient24-kalkulyator-poter) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
